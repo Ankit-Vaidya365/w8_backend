@@ -1,0 +1,21 @@
+$kind: http-request
+name: localhost:5000/api/tasks
+description: ""
+url: localhost:5000/api/tasks
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"Finish assignment\",\r
+
+    \    \"description\": \"Make report for assignment\",\r
+
+    \    \"dueDate\": \"2026-12-20\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0a2b}}"
+order: 3000
